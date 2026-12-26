@@ -4,7 +4,7 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://herrryan.github.io",
     title: "Ryan Guo",
-    description: "Cloud Architecture, AI Engineering, Systems Programming & Native macOS Tools.",
+    description: "Cloud Architecture, AI Systems, Native macOS Tools & Bilingual Interactive Learning Guides.",
     author: "Ryan Guo",
     profile: "https://herrryan.github.io",
     ogImage: "default-og.jpg",
